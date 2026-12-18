@@ -1,0 +1,153 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "velocidad": "+8%",
+  "texto": "Te falta UN segundo… El guardián viene pisándote los talones. No voltees… no voltees… ¡Llegaste! A salvo en tu rancho. Esto es Burbujas para Criaturas. ¿Tú lo hubieras logrado?",
+  "palabras": [
+    {
+      "palabra": "Te",
+      "inicio": 0.096,
+      "fin": 0.2
+    },
+    {
+      "palabra": "falta",
+      "inicio": 0.212,
+      "fin": 0.594
+    },
+    {
+      "palabra": "UN",
+      "inicio": 0.606,
+      "fin": 0.733
+    },
+    {
+      "palabra": "segundo",
+      "inicio": 0.744,
+      "fin": 1.312
+    },
+    {
+      "palabra": "El",
+      "inicio": 2.107,
+      "fin": 2.245
+    },
+    {
+      "palabra": "guardián",
+      "inicio": 2.257,
+      "fin": 2.662
+    },
+    {
+      "palabra": "viene",
+      "inicio": 2.674,
+      "fin": 2.94
+    },
+    {
+      "palabra": "pisándote",
+      "inicio": 2.951,
+      "fin": 3.565
+    },
+    {
+      "palabra": "los",
+      "inicio": 3.576,
+      "fin": 3.738
+    },
+    {
+      "palabra": "talones",
+      "inicio": 3.75,
+      "fin": 4.352
+    },
+    {
+      "palabra": "No",
+      "inicio": 5.162,
+      "fin": 5.347
+    },
+    {
+      "palabra": "voltees",
+      "inicio": 5.359,
+      "fin": 5.937
+    },
+    {
+      "palabra": "no",
+      "inicio": 6.1,
+      "fin": 6.262
+    },
+    {
+      "palabra": "voltees",
+      "inicio": 6.273,
+      "fin": 6.875
+    },
+    {
+      "palabra": "Llegaste",
+      "inicio": 7.685,
+      "fin": 8.299
+    },
+    {
+      "palabra": "A",
+      "inicio": 9.097,
+      "fin": 9.201
+    },
+    {
+      "palabra": "salvo",
+      "inicio": 9.213,
+      "fin": 9.583
+    },
+    {
+      "palabra": "en",
+      "inicio": 9.595,
+      "fin": 9.687
+    },
+    {
+      "palabra": "tu",
+      "inicio": 9.699,
+      "fin": 9.803
+    },
+    {
+      "palabra": "rancho",
+      "inicio": 9.815,
+      "fin": 10.255
+    },
+    {
+      "palabra": "Esto",
+      "inicio": 11.053,
+      "fin": 11.319
+    },
+    {
+      "palabra": "es",
+      "inicio": 11.331,
+      "fin": 11.435
+    },
+    {
+      "palabra": "Burbujas",
+      "inicio": 11.447,
+      "fin": 11.956
+    },
+    {
+      "palabra": "para",
+      "inicio": 11.968,
+      "fin": 12.118
+    },
+    {
+      "palabra": "Criaturas",
+      "inicio": 12.13,
+      "fin": 12.812
+    },
+    {
+      "palabra": "Tú",
+      "inicio": 13.611,
+      "fin": 13.738
+    },
+    {
+      "palabra": "lo",
+      "inicio": 13.75,
+      "fin": 13.9
+    },
+    {
+      "palabra": "hubieras",
+      "inicio": 13.912,
+      "fin": 14.259
+    },
+    {
+      "palabra": "logrado",
+      "inicio": 14.271,
+      "fin": 14.745
+    }
+  ],
+  "duracion_aprox": 14.745
+}

@@ -1,0 +1,43 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "velocidad": "+8%",
+  "texto": "Nadie conoce este juego de Roblox… todavía.",
+  "palabras": [
+    {
+      "palabra": "Nadie",
+      "inicio": 0.096,
+      "fin": 0.432
+    },
+    {
+      "palabra": "conoce",
+      "inicio": 0.444,
+      "fin": 0.941
+    },
+    {
+      "palabra": "este",
+      "inicio": 0.953,
+      "fin": 1.173
+    },
+    {
+      "palabra": "juego",
+      "inicio": 1.184,
+      "fin": 1.508
+    },
+    {
+      "palabra": "de",
+      "inicio": 1.52,
+      "fin": 1.624
+    },
+    {
+      "palabra": "Roblox",
+      "inicio": 1.636,
+      "fin": 2.18
+    },
+    {
+      "palabra": "todavía",
+      "inicio": 2.365,
+      "fin": 2.909
+    }
+  ],
+  "duracion_aprox": 2.909
+}

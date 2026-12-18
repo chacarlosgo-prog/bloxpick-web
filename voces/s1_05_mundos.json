@@ -1,0 +1,153 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "velocidad": "+8%",
+  "texto": "Nueve mundos en un solo juego de Roblox. Desde la pradera… hasta el Cosmos. Cada uno con sus propias criaturas. Se llama Burbujas para Criaturas. ¿Hasta dónde llegas tú?",
+  "palabras": [
+    {
+      "palabra": "Nueve",
+      "inicio": 0.096,
+      "fin": 0.351
+    },
+    {
+      "palabra": "mundos",
+      "inicio": 0.362,
+      "fin": 0.791
+    },
+    {
+      "palabra": "en",
+      "inicio": 0.802,
+      "fin": 0.895
+    },
+    {
+      "palabra": "un",
+      "inicio": 0.906,
+      "fin": 1.022
+    },
+    {
+      "palabra": "solo",
+      "inicio": 1.034,
+      "fin": 1.312
+    },
+    {
+      "palabra": "juego",
+      "inicio": 1.323,
+      "fin": 1.624
+    },
+    {
+      "palabra": "de",
+      "inicio": 1.636,
+      "fin": 1.728
+    },
+    {
+      "palabra": "Roblox",
+      "inicio": 1.74,
+      "fin": 2.365
+    },
+    {
+      "palabra": "Desde",
+      "inicio": 3.171,
+      "fin": 3.449
+    },
+    {
+      "palabra": "la",
+      "inicio": 3.461,
+      "fin": 3.553
+    },
+    {
+      "palabra": "pradera",
+      "inicio": 3.565,
+      "fin": 3.993
+    },
+    {
+      "palabra": "hasta",
+      "inicio": 4.19,
+      "fin": 4.444
+    },
+    {
+      "palabra": "el",
+      "inicio": 4.456,
+      "fin": 4.56
+    },
+    {
+      "palabra": "Cosmos",
+      "inicio": 4.572,
+      "fin": 5.15
+    },
+    {
+      "palabra": "Cada",
+      "inicio": 5.961,
+      "fin": 6.25
+    },
+    {
+      "palabra": "uno",
+      "inicio": 6.262,
+      "fin": 6.562
+    },
+    {
+      "palabra": "con",
+      "inicio": 6.574,
+      "fin": 6.736
+    },
+    {
+      "palabra": "sus",
+      "inicio": 6.748,
+      "fin": 6.956
+    },
+    {
+      "palabra": "propias",
+      "inicio": 6.968,
+      "fin": 7.326
+    },
+    {
+      "palabra": "criaturas",
+      "inicio": 7.338,
+      "fin": 8.021
+    },
+    {
+      "palabra": "Se",
+      "inicio": 8.831,
+      "fin": 8.993
+    },
+    {
+      "palabra": "llama",
+      "inicio": 9.005,
+      "fin": 9.271
+    },
+    {
+      "palabra": "Burbujas",
+      "inicio": 9.282,
+      "fin": 9.826
+    },
+    {
+      "palabra": "para",
+      "inicio": 9.838,
+      "fin": 10.012
+    },
+    {
+      "palabra": "Criaturas",
+      "inicio": 10.023,
+      "fin": 10.718
+    },
+    {
+      "palabra": "Hasta",
+      "inicio": 11.528,
+      "fin": 11.817
+    },
+    {
+      "palabra": "dónde",
+      "inicio": 11.829,
+      "fin": 12.095
+    },
+    {
+      "palabra": "llegas",
+      "inicio": 12.107,
+      "fin": 12.512
+    },
+    {
+      "palabra": "tú",
+      "inicio": 12.523,
+      "fin": 12.72
+    }
+  ],
+  "duracion_aprox": 12.72
+}

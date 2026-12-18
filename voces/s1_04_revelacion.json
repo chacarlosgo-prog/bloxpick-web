@@ -1,0 +1,178 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "velocidad": "+8%",
+  "texto": "¿Qué sale de esta burbuja? Uno en dos… uno en veinte… ¡uno en ochenta y tres! ¡Un Grifo Pompa legendario! En Burbujas para Criaturas nunca sabes qué te toca. ¿Cuál te salió a ti?",
+  "palabras": [
+    {
+      "palabra": "Qué",
+      "inicio": 0.096,
+      "fin": 0.258
+    },
+    {
+      "palabra": "sale",
+      "inicio": 0.27,
+      "fin": 0.582
+    },
+    {
+      "palabra": "de",
+      "inicio": 0.594,
+      "fin": 0.814
+    },
+    {
+      "palabra": "esta",
+      "inicio": 0.825,
+      "fin": 1.034
+    },
+    {
+      "palabra": "burbuja",
+      "inicio": 1.045,
+      "fin": 1.624
+    },
+    {
+      "palabra": "Uno",
+      "inicio": 2.419,
+      "fin": 2.651
+    },
+    {
+      "palabra": "en",
+      "inicio": 2.662,
+      "fin": 2.755
+    },
+    {
+      "palabra": "dos",
+      "inicio": 2.766,
+      "fin": 3.021
+    },
+    {
+      "palabra": "uno",
+      "inicio": 3.252,
+      "fin": 3.426
+    },
+    {
+      "palabra": "en",
+      "inicio": 3.438,
+      "fin": 3.53
+    },
+    {
+      "palabra": "veinte",
+      "inicio": 3.542,
+      "fin": 3.889
+    },
+    {
+      "palabra": "uno",
+      "inicio": 4.086,
+      "fin": 4.282
+    },
+    {
+      "palabra": "en",
+      "inicio": 4.294,
+      "fin": 4.363
+    },
+    {
+      "palabra": "ochenta",
+      "inicio": 4.375,
+      "fin": 4.722
+    },
+    {
+      "palabra": "y",
+      "inicio": 4.734,
+      "fin": 4.78
+    },
+    {
+      "palabra": "tres",
+      "inicio": 4.792,
+      "fin": 5.185
+    },
+    {
+      "palabra": "Un",
+      "inicio": 5.995,
+      "fin": 6.146
+    },
+    {
+      "palabra": "Grifo",
+      "inicio": 6.157,
+      "fin": 6.47
+    },
+    {
+      "palabra": "Pompa",
+      "inicio": 6.481,
+      "fin": 6.771
+    },
+    {
+      "palabra": "legendario",
+      "inicio": 6.782,
+      "fin": 7.465
+    },
+    {
+      "palabra": "En",
+      "inicio": 8.264,
+      "fin": 8.403
+    },
+    {
+      "palabra": "Burbujas",
+      "inicio": 8.414,
+      "fin": 8.866
+    },
+    {
+      "palabra": "para",
+      "inicio": 8.877,
+      "fin": 9.028
+    },
+    {
+      "palabra": "Criaturas",
+      "inicio": 9.039,
+      "fin": 9.572
+    },
+    {
+      "palabra": "nunca",
+      "inicio": 9.583,
+      "fin": 9.919
+    },
+    {
+      "palabra": "sabes",
+      "inicio": 9.931,
+      "fin": 10.289
+    },
+    {
+      "palabra": "qué",
+      "inicio": 10.301,
+      "fin": 10.417
+    },
+    {
+      "palabra": "te",
+      "inicio": 10.428,
+      "fin": 10.544
+    },
+    {
+      "palabra": "toca",
+      "inicio": 10.556,
+      "fin": 10.926
+    },
+    {
+      "palabra": "Cuál",
+      "inicio": 11.736,
+      "fin": 12.014
+    },
+    {
+      "palabra": "te",
+      "inicio": 12.025,
+      "fin": 12.118
+    },
+    {
+      "palabra": "salió",
+      "inicio": 12.13,
+      "fin": 12.454
+    },
+    {
+      "palabra": "a",
+      "inicio": 12.465,
+      "fin": 12.523
+    },
+    {
+      "palabra": "ti",
+      "inicio": 12.535,
+      "fin": 12.789
+    }
+  ],
+  "duracion_aprox": 12.789
+}

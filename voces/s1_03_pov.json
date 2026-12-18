@@ -1,0 +1,153 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "velocidad": "+8%",
+  "texto": "POV: tu amigo por fin atrapó una criatura rara… y tú traes un alfiler. ¡Pop! Perdón, amigo. Así se juega Burbujas para Criaturas, en Roblox. Mándaselo a ese amigo.",
+  "palabras": [
+    {
+      "palabra": "POV",
+      "inicio": 0.096,
+      "fin": 0.617
+    },
+    {
+      "palabra": "tu",
+      "inicio": 0.86,
+      "fin": 0.941
+    },
+    {
+      "palabra": "amigo",
+      "inicio": 0.953,
+      "fin": 1.265
+    },
+    {
+      "palabra": "por",
+      "inicio": 1.277,
+      "fin": 1.439
+    },
+    {
+      "palabra": "fin",
+      "inicio": 1.45,
+      "fin": 1.682
+    },
+    {
+      "palabra": "atrapó",
+      "inicio": 1.694,
+      "fin": 2.041
+    },
+    {
+      "palabra": "una",
+      "inicio": 2.052,
+      "fin": 2.261
+    },
+    {
+      "palabra": "criatura",
+      "inicio": 2.272,
+      "fin": 2.712
+    },
+    {
+      "palabra": "rara",
+      "inicio": 2.724,
+      "fin": 3.036
+    },
+    {
+      "palabra": "y",
+      "inicio": 3.268,
+      "fin": 3.406
+    },
+    {
+      "palabra": "tú",
+      "inicio": 3.418,
+      "fin": 3.557
+    },
+    {
+      "palabra": "traes",
+      "inicio": 3.568,
+      "fin": 3.962
+    },
+    {
+      "palabra": "un",
+      "inicio": 3.974,
+      "fin": 4.078
+    },
+    {
+      "palabra": "alfiler",
+      "inicio": 4.089,
+      "fin": 4.61
+    },
+    {
+      "palabra": "Pop",
+      "inicio": 5.405,
+      "fin": 5.729
+    },
+    {
+      "palabra": "Perdón",
+      "inicio": 6.551,
+      "fin": 7.002
+    },
+    {
+      "palabra": "amigo",
+      "inicio": 7.257,
+      "fin": 7.743
+    },
+    {
+      "palabra": "Así",
+      "inicio": 8.53,
+      "fin": 8.773
+    },
+    {
+      "palabra": "se",
+      "inicio": 8.785,
+      "fin": 8.9
+    },
+    {
+      "palabra": "juega",
+      "inicio": 8.912,
+      "fin": 9.178
+    },
+    {
+      "palabra": "Burbujas",
+      "inicio": 9.19,
+      "fin": 9.722
+    },
+    {
+      "palabra": "para",
+      "inicio": 9.734,
+      "fin": 9.896
+    },
+    {
+      "palabra": "Criaturas",
+      "inicio": 9.907,
+      "fin": 10.521
+    },
+    {
+      "palabra": "en",
+      "inicio": 10.694,
+      "fin": 10.856
+    },
+    {
+      "palabra": "Roblox",
+      "inicio": 10.868,
+      "fin": 11.493
+    },
+    {
+      "palabra": "Mándaselo",
+      "inicio": 12.303,
+      "fin": 13.032
+    },
+    {
+      "palabra": "a",
+      "inicio": 13.044,
+      "fin": 13.16
+    },
+    {
+      "palabra": "ese",
+      "inicio": 13.171,
+      "fin": 13.391
+    },
+    {
+      "palabra": "amigo",
+      "inicio": 13.403,
+      "fin": 13.819
+    }
+  ],
+  "duracion_aprox": 13.819
+}

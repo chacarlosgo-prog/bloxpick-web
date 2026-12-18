@@ -1,0 +1,143 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "velocidad": "+8%",
+  "texto": "La tenías… ya casi llegabas a tu rancho… y no. Alguien te reventó la burbuja. Burbujas para Criaturas, en Roblox. Etiqueta al que siempre pierde la burbuja.",
+  "palabras": [
+    {
+      "palabra": "La",
+      "inicio": 0.096,
+      "fin": 0.224
+    },
+    {
+      "palabra": "tenías",
+      "inicio": 0.235,
+      "fin": 0.756
+    },
+    {
+      "palabra": "ya",
+      "inicio": 0.93,
+      "fin": 1.08
+    },
+    {
+      "palabra": "casi",
+      "inicio": 1.092,
+      "fin": 1.416
+    },
+    {
+      "palabra": "llegabas",
+      "inicio": 1.427,
+      "fin": 1.867
+    },
+    {
+      "palabra": "a",
+      "inicio": 1.879,
+      "fin": 1.925
+    },
+    {
+      "palabra": "tu",
+      "inicio": 1.937,
+      "fin": 2.052
+    },
+    {
+      "palabra": "rancho",
+      "inicio": 2.064,
+      "fin": 2.515
+    },
+    {
+      "palabra": "y",
+      "inicio": 2.677,
+      "fin": 2.758
+    },
+    {
+      "palabra": "no.",
+      "inicio": 2.77,
+      "fin": 2.978
+    },
+    {
+      "palabra": "Alguien",
+      "inicio": 3.773,
+      "fin": 4.132
+    },
+    {
+      "palabra": "te",
+      "inicio": 4.144,
+      "fin": 4.224
+    },
+    {
+      "palabra": "reventó",
+      "inicio": 4.236,
+      "fin": 4.618
+    },
+    {
+      "palabra": "la",
+      "inicio": 4.63,
+      "fin": 4.722
+    },
+    {
+      "palabra": "burbuja",
+      "inicio": 4.734,
+      "fin": 5.266
+    },
+    {
+      "palabra": "Burbujas",
+      "inicio": 6.065,
+      "fin": 6.597
+    },
+    {
+      "palabra": "para",
+      "inicio": 6.609,
+      "fin": 6.759
+    },
+    {
+      "palabra": "Criaturas",
+      "inicio": 6.771,
+      "fin": 7.419
+    },
+    {
+      "palabra": "en",
+      "inicio": 7.581,
+      "fin": 7.755
+    },
+    {
+      "palabra": "Roblox",
+      "inicio": 7.766,
+      "fin": 8.345
+    },
+    {
+      "palabra": "Etiqueta",
+      "inicio": 9.155,
+      "fin": 9.664
+    },
+    {
+      "palabra": "al",
+      "inicio": 9.676,
+      "fin": 9.78
+    },
+    {
+      "palabra": "que",
+      "inicio": 9.792,
+      "fin": 9.896
+    },
+    {
+      "palabra": "siempre",
+      "inicio": 9.907,
+      "fin": 10.289
+    },
+    {
+      "palabra": "pierde",
+      "inicio": 10.301,
+      "fin": 10.625
+    },
+    {
+      "palabra": "la",
+      "inicio": 10.637,
+      "fin": 10.718
+    },
+    {
+      "palabra": "burbuja",
+      "inicio": 10.729,
+      "fin": 11.273
+    }
+  ],
+  "duracion_aprox": 11.273
+}
