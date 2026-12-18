@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Bloxpick · Conexión</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}textarea{width:100%;height:120px;font-family:monospace}</style></head>
+<body>
+<h1>Conexión con Instagram</h1>
+<p id="estado">Leyendo respuesta…</p>
+<textarea id="valor" readonly hidden></textarea>
+<p><small>Esta página no guarda ni envía nada: solo muestra lo que Meta devolvió en la dirección, para copiarlo.</small></p>
+<script>
+const q=new URLSearchParams(location.search), h=new URLSearchParams(location.hash.slice(1));
+const v=h.get('access_token')||q.get('code')||h.get('code');
+const e=q.get('error_description')||q.get('error')||h.get('error');
+const est=document.getElementById('estado'), t=document.getElementById('valor');
+if(v){est.textContent=(h.get('access_token')?'Token recibido':'Código recibido')+'. Cópialo y guárdalo en el entorno; no lo pegues en ningún chat.';t.value=v;t.hidden=false;history.replaceState(null,'',location.pathname);}
+else if(e){est.textContent='Meta devolvió un error: '+e;}
+else{est.textContent='No llegó ningún código.';}
+</script>
+</body></html>
