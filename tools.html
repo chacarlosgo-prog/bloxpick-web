@@ -25,12 +25,14 @@ footer a{color:inherit}
 </style></head>
 <body><main>
 <h1>The tools behind my videos</h1>
-<p class="intro">I make block-character stories with a small set of tools. These are the ones I really use.</p>
-<p class="aviso" id="aviso" hidden>Links marked <strong>Ad</strong> are affiliate links. I'm an independent affiliate and I earn a commission if you subscribe through them.</p>
+<p class="intro">I make block-character stories with a small set of tools. These are the ones I use.</p>
+<p class="aviso" id="aviso" hidden>Links marked <strong>Ad</strong> are affiliate links. I'm an independent affiliate and I may earn a commission if you subscribe through them.</p>
 <ul id="lista"></ul>
+<h2>Make your own</h2>
+<a class="juego" href="guide.html">Free guide: your first block cartoon</a>
 <h2>The game I'm building</h2>
 <a class="juego" href="https://www.roblox.com/games/137770585548328">Bubble a Pet, on Roblox</a>
-<footer>Bloxpick is not affiliated with Roblox. <a href="https://www.instagram.com/bloxpick/">@bloxpick on Instagram</a></footer>
+<footer>Bloxpick is not affiliated with Roblox. <a href="https://www.instagram.com/bloxpick/">@bloxpick on Instagram</a><span id="marcas"></span></footer>
 </main>
 <script src="enlaces.js"></script>
 <script>
@@ -39,10 +41,13 @@ const HERRAMIENTAS = [
   {nombre:"Blender", uso:"Every character, street and camera move. It's free.", url:"https://www.blender.org"},
   {nombre:"Claude", uso:"Writes the code that builds and animates each scene in Blender.", url:"https://claude.com"},
   {id:"vidiq", nombre:"vidIQ", uso:"Finding which video formats are taking off before I write.", url:"https://vidiq.com"},
+  {id:"higgsfield", soloConEnlace:true, nombre:"Higgsfield", uso:"Makes AI video clips if you don't want to use Blender. I haven't used it in my videos yet.", url:"https://higgsfield.ai"},
 ];
+document.getElementById("marcas").textContent = MARCAS();
 const lista = document.getElementById("lista");
 for (const h of HERRAMIENTAS) {
-  const af = (h.id && AFILIADO[h.id] || "").trim(), pagado = af.startsWith("https://");
+  const af = h.id ? enlaceAfiliado(h.id) : "", pagado = !!af;
+  if (h.soloConEnlace && !pagado) continue;
   const li = document.createElement("li"), a = document.createElement("a");
   a.className = "casa"; a.href = pagado ? af : h.url; if (pagado) a.rel = "sponsored";
   const pon = (clase, texto) => { const s = document.createElement("span"); s.className = clase; s.textContent = texto; a.append(s); };
