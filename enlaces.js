@@ -2,7 +2,7 @@
 // Si uno queda vacío, sale el enlace normal, sin aviso de comisión.
 // Higgsfield solo aparece cuando tiene enlace.
 const AFILIADO = {
-  elevenlabs: "",
+  elevenlabs: "https://try.elevenlabs.io/538lxzjff4lu",
   higgsfield: "",
   vidiq: "",
 };
