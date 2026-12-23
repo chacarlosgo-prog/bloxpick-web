@@ -1,0 +1,36 @@
+@font-face{font-family:"Lilita One";src:url(fuentes/LilitaOne-Regular.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#eef3fb;background:#0c1830 linear-gradient(#081123,#14294a 60%,#1c3556) fixed;font:17px/1.5 system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:44px 20px 56px}
+h1{font:400 40px/1.05 "Lilita One",system-ui,sans-serif;margin:0 0 12px;text-wrap:balance}
+p{margin:0}
+.intro{color:#c3d1e8;margin-bottom:26px}
+a:focus-visible{outline:3px solid #ffce54;outline-offset:3px}
+h2{font:400 25px/1.2 "Lilita One",system-ui,sans-serif;margin:38px 0 12px}
+footer{margin-top:36px;font-size:14.5px;color:#a9bad6}
+footer a{color:inherit}
+ol:not(.llano){list-style:none;counter-reset:n;margin:26px 0 0;padding:0}
+ol.llano{margin:16px 0;padding-left:24px} ol.llano li{padding:0 0 10px 6px} ol.llano li::marker{color:#ffce54;font-weight:700}
+h3{font:400 22px/1.2 "Lilita One",system-ui,sans-serif} .mini{margin:30px 0 8px}
+h2.paso{font-size:32px;margin:0 0 10px;color:#ffce54} section{margin-top:52px}
+section a,.pie a{color:#ffe3a1}
+video{display:block;width:100%;height:auto;max-width:300px;margin:0 auto;border-radius:14px}
+.pie{margin:12px 0 22px;font-size:15px;color:#c3d1e8;text-align:center}
+a.boton{display:block;margin-top:14px;padding:15px;border-radius:14px;border:2px solid #ffce54;color:#ffe3a1;font:400 21px/1.2 "Lilita One",system-ui,sans-serif;text-align:center;text-decoration:none}
+.comision{margin-top:16px;padding:12px 16px;border-radius:12px;background:#0a1428;font-size:15px}
+ol:not(.llano) li{counter-increment:n;position:relative;padding:0 0 26px 58px}
+ol:not(.llano) li::before{content:counter(n);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:#ffce54;color:#1d2536;font:400 22px/40px "Lilita One",system-ui,sans-serif;text-align:center}
+ol:not(.llano) li:not(:last-child)::after{content:"";position:absolute;left:19px;top:46px;bottom:6px;width:2px;background:#3a5580}
+li h3{margin:0 0 4px;padding-top:6px}
+.ej{margin-top:8px;color:#ffe3a1;font-style:italic}
+pre{margin:14px 0;padding:18px;border-radius:14px;background:#f6e7c8;color:#1d2536;font:15.5px/1.5 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
+button{width:100%;padding:15px;border:0;border-radius:14px;background:#ffce54;color:#1d2536;font:400 21px/1.2 "Lilita One",system-ui,sans-serif;cursor:pointer}
+button:hover{background:#ffdc82}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.otra{margin-top:34px} .otra a{color:#ffe3a1}
+.idioma{float:right;margin:4px 0 0 14px;font-size:15px;color:#ffe3a1}
+.resumen{margin:26px 0 0;padding:16px 18px;border-radius:14px;background:#0a1428}
+.resumen p+p{margin-top:8px}
+.camino{margin:28px 0 0;padding:18px 18px 20px;border-radius:14px;border:2px solid #3a5580}
+.camino h3{margin:0 0 8px} .camino pre{margin-bottom:12px} .camino+.camino{margin-top:18px}
+.costo{display:inline-block;margin:0 0 10px;padding:3px 10px;border-radius:7px;background:#3a5580;color:#fff;font-size:14px;font-weight:700}

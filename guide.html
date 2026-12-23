@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to make your own block cartoon · Bloxpick</title>
+<meta name="description" content="A free guide: write the story, build the characters, give them a voice and put it together.">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body><main>
+<a class="idioma" href="guia.html">Español</a>
+<h1>How to make your own block cartoon</h1>
+<p class="intro">This is how I make mine, in four steps. You don't need to know how to draw or animate.</p>
+<video src="img/starter.mp4" poster="img/starter.jpg" width="360" height="640" autoplay muted loop playsinline aria-label="A block character with orange hair waves at the camera"></video>
+<p class="pie">You can make this one today, for free. It's in step 2.</p>
+<div class="resumen"><p><strong>On your phone?</strong> You can do the story and the voice right now.</p><p><strong>On a computer?</strong> You can do all of it.</p></div>
+<p class="otra" style="margin-top:14px"><button type="button" data-enviar hidden>Send this page to my computer</button></p>
+<section>
+<h2 class="paso">1. Write the story</h2>
+<p>A rule and a monster are not enough. We need to care about someone. These are the seven beats of The Porch Light, my first story, with the line I used for each one.</p>
+<ol>
+<li><h3>The rule</h3><p>One strange rule about a normal object. Say it in the first 3 seconds.</p><p class="ej">On my street, your porch light can never go out.</p></li>
+<li><h3>The price</h3><p>What happens to people who break it.</p><p class="ej">If your light is off by morning, your house is gone.</p></li>
+<li><h3>The person</h3><p>Someone you love, and one small habit you share. This is your clue. Make it look sweet, not important.</p><p class="ej">Every night we said goodnight with two blinks of a flashlight.</p></li>
+<li><h3>The loss</h3><p>They break the rule. Someone normal reacts in a way that feels wrong.</p><p class="ej">Mom smiled and said, who's Theo?</p></li>
+<li><h3>The countdown</h3><p>Tonight it is your turn, and it is getting closer.</p><p class="ej">Eleven. Twelve. We're thirteen.</p></li>
+<li><h3>The turn</h3><p>The clue comes back in the worst place and changes what the monster is.</p><p class="ej">Something on its back blinked. Twice.</p></li>
+<li><h3>The last picture</h3><p>End on an image that answers one question and opens a bigger one. No explaining.</p><p class="ej">So I blinked twice, and turned mine off.</p></li>
+</ol>
+<h3 class="mini">Now write yours</h3>
+<p>Fill in the brackets and paste it into any AI chat. Then cut every line you would not say out loud.</p>
+<pre id="historia">Write a 60 second scary story told in first person by a kid.
+The everyday object is: [OBJECT]
+The rule is: [RULE]
+The person who disappears is: [NAME], and our private signal is: [SIGNAL]
+
+Follow this order: the rule, the price of breaking it, the person and the signal, the loss, a countdown, the signal coming back in the worst place, one last picture.
+
+Use sentences of 3 to 10 words and specific details, like an exact time. About 170 words. No blood. The monster must not be the real danger. Do not explain the ending. Use only original characters and places.</pre>
+<button type="button" data-copiar="historia">Copy the story prompt</button>
+</section>
+<section>
+<h2 class="paso">2. Build the character</h2>
+<div class="camino">
+<h3>With Blender</h3>
+<span class="costo">Free · needs a computer</span>
+<p>This is what I use. A script builds the scene, so you don't have to learn all of Blender.</p>
+<ol class="llano">
+<li>Install <a href="https://www.blender.org/download/">Blender</a> and open it.</li>
+<li>Go to the Scripting tab and press New.</li>
+<li>Copy my starter script, paste it and press the play button. Your character appears.</li>
+<li>Press F12 to see one picture.</li>
+<li>Choose Render, then Render Animation, and let it run. It can take 10 minutes or more. You get a video called my_cartoon.mp4.</li>
+</ol>
+<button type="button" data-archivo="starter_scene.py">Copy the starter script</button>
+<p class="pie">Made with Blender 5.3. You can also <a href="starter_scene.py" download>download the file</a>.</p>
+<p>The colors are at the top of the script, so change those first. For a new character, place or movement, ask an AI chat. I use <a href="https://claude.com">Claude</a>.</p>
+<pre id="escena">Change this Blender script for me. Keep it as one script that runs from the Scripting tab.
+
+The character: [WHO, HAIR, CLOTHES]
+The place: [WHERE AND WHAT TIME OF DAY]
+What happens: [ONE ACTION, SECOND BY SECOND]
+The camera: [WHERE IT STARTS AND ENDS]
+
+Keep the block style, the vertical format and three lights: one warm, one cool and one behind. Use only original designs. First tell me in two lines what you will change.
+
+[PASTE THE SCRIPT HERE]</pre>
+<button type="button" data-copiar="escena">Copy the scene prompt</button>
+</div>
+<div class="camino" data-solo="higgsfield" hidden>
+<h3>With Higgsfield</h3>
+<span class="costo">Paid · works in the browser</span>
+<p>It makes a picture and then moves it with AI, so there is nothing to install. By their own numbers, an 8 second clip costs about 2 dollars. I haven't made one of my videos with it yet, so start with one short clip.</p>
+<ol class="llano">
+<li>Make a picture of your character with the first prompt.</li>
+<li>On the finished picture, press Turn to Video.</li>
+<li>Paste the second prompt. Ask for one action per clip.</li>
+</ol>
+<pre id="imagen">A 3D block character, [WHO, HAIR, CLOTHES], standing in [PLACE], [TIME OF DAY]. Rounded toy-like blocks, big square eyes, soft warm light on one side, cool light behind. Vertical 9:16. Original design, no logos, no text.</pre>
+<button type="button" data-copiar="imagen">Copy the picture prompt</button>
+<pre id="movimiento">The character [ONE ACTION]. The camera pushes in slowly. Same character, same clothes, same room from start to end. No cuts, no text.</pre>
+<button type="button" data-copiar="movimiento">Copy the movement prompt</button>
+<p><a class="boton" data-af="higgsfield" href="https://higgsfield.ai">Open Higgsfield</a></p>
+</div>
+</section>
+<section>
+<h2 class="paso">3. Give it a voice</h2>
+<p>I use <strong>ElevenLabs</strong> with the voice called Chris. These are the things that made the difference:</p>
+<ol class="llano">
+<li>Tell it how to act, in brackets. The same line changes completely.</li>
+<li>Generate the whole story at once. Short pieces sound like different people.</li>
+<li>Cut the silence and speed it up a little. Leave a pause only before a scare.</li>
+</ol>
+<pre id="voz">[curious, slightly spooky storyteller] On my street, your porch light can never go out.
+[tense] And it whispered...
+[whispers] turn it off.</pre>
+<button type="button" data-copiar="voz">Copy this example</button>
+<p style="margin-top:18px">The free plan is enough to try it. If you post to earn money, check that your plan includes the commercial license.</p>
+<p><a class="boton" data-af="elevenlabs" href="https://elevenlabs.io">Open ElevenLabs</a></p>
+</section>
+<section>
+<h2 class="paso">4. Put it together</h2>
+<ol class="llano">
+<li>Put the clips and the voice in any video editor, vertical.</li>
+<li>Change the shot every 1 to 3 seconds, on the word that matters.</li>
+<li>Show the words on screen, big, one or two at a time.</li>
+<li>Keep the music low, and use only music you are allowed to use.</li>
+<li>Watch it once without sound. If you can't follow it, change the pictures, not the words.</li>
+</ol>
+</section>
+<p class="otra">Made one? Tag <a href="https://www.instagram.com/bloxpick/">@bloxpick</a> so I can see it. Everything I use is on <a href="tools.html">my tools page</a>.</p>
+<footer>Free to use for your own cartoons. Bloxpick is not affiliated with Roblox.<span class="marcas"></span></footer>
+</main>
+<script src="enlaces.js"></script>
+<script src="guide.js"></script>
+</body></html>
