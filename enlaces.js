@@ -3,7 +3,7 @@
 // Higgsfield solo aparece cuando tiene enlace.
 const AFILIADO = {
   elevenlabs: "https://try.elevenlabs.io/538lxzjff4lu",
-  higgsfield: "",
+  higgsfield: "https://higgsfield.ai/?fpr=lomyny",
   vidiq: "",
 };
 
