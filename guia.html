@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cómo hacer tu propia caricatura de bloques · Bloxpick</title>
+<meta name="description" content="Guía gratis: escribe la historia, arma los personajes, dales voz y edítala.">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body><main>
+<a class="idioma" href="guide.html">English</a>
+<h1>Cómo hacer tu propia caricatura de bloques</h1>
+<p class="intro">Así hago las mías, en cuatro pasos. No necesitas saber dibujar ni animar.</p>
+<video src="img/starter.mp4" poster="img/starter.jpg" width="360" height="640" autoplay muted loop playsinline aria-label="Un personaje de bloques con pelo naranja saluda a la cámara"></video>
+<p class="pie">Este lo puedes hacer hoy, gratis. Está en el paso 2.</p>
+<div class="resumen"><p><strong>¿Estás en el celular?</strong> Puedes hacer la historia y la voz ahora mismo.</p><p><strong>¿Tienes computadora?</strong> Puedes hacer todo.</p></div>
+<p class="otra" style="margin-top:14px"><button type="button" data-enviar hidden>Mandar esta página a mi computadora</button></p>
+<section>
+<h2 class="paso">1. Escribe la historia</h2>
+<p>Una regla y un monstruo no bastan. Tiene que importarnos alguien. Estos son los siete momentos de The Porch Light, mi primera historia, con la frase que usé en cada uno.</p>
+<ol>
+<li><h3>La regla</h3><p>Una regla rara sobre un objeto normal. Dila en los primeros 3 segundos.</p><p class="ej">En mi calle, la luz de tu porche nunca se puede apagar.</p></li>
+<li><h3>El precio</h3><p>Qué le pasa a quien la rompe.</p><p class="ej">Si tu luz amanece apagada, tu casa ya no está.</p></li>
+<li><h3>La persona</h3><p>Alguien que quieres y un gesto que comparten. Esa es la pista. Que se vea tierna, no importante.</p><p class="ej">Cada noche nos despedíamos con dos parpadeos de linterna.</p></li>
+<li><h3>La pérdida</h3><p>Rompe la regla. Alguien normal reacciona de una forma que se siente mal.</p><p class="ej">Mamá sonrió y dijo: ¿quién es Theo?</p></li>
+<li><h3>La cuenta</h3><p>Esta noche te toca a ti, y se está acercando.</p><p class="ej">Once. Doce. Nosotros somos el trece.</p></li>
+<li><h3>El giro</h3><p>La pista regresa en el peor lugar y cambia lo que es el monstruo.</p><p class="ej">Algo en su espalda parpadeó. Dos veces.</p></li>
+<li><h3>La última imagen</h3><p>Termina con una imagen que contesta una pregunta y abre otra más grande. Sin explicar.</p><p class="ej">Entonces parpadeé dos veces y apagué la mía.</p></li>
+</ol>
+<h3 class="mini">Ahora escribe la tuya</h3>
+<p>Llena los corchetes y pégalo en cualquier chat de IA. Después quita cada frase que no dirías en voz alta.</p>
+<pre id="historia">Escribe una historia de miedo de 60 segundos contada en primera persona por un niño.
+El objeto de todos los días es: [OBJETO]
+La regla es: [REGLA]
+La persona que desaparece es: [NOMBRE], y nuestra señal secreta es: [SEÑAL]
+
+Sigue este orden: la regla, el precio de romperla, la persona y la señal, la pérdida, una cuenta regresiva, la señal que regresa en el peor lugar, una última imagen.
+
+Usa frases de 3 a 10 palabras y detalles exactos, como una hora. Unas 170 palabras. Sin sangre. El monstruo no debe ser el verdadero peligro. No expliques el final. Usa solo personajes y lugares originales.</pre>
+<button type="button" data-copiar="historia">Copiar el texto de la historia</button>
+</section>
+<section>
+<h2 class="paso">2. Arma el personaje</h2>
+<div class="camino">
+<h3>Con Blender</h3>
+<span class="costo">Gratis · necesita computadora</span>
+<p>Es lo que yo uso. Un código arma la escena, así que no tienes que aprender todo Blender.</p>
+<ol class="llano">
+<li>Instala <a href="https://www.blender.org/download/">Blender</a> y ábrelo.</li>
+<li>Ve a la pestaña Scripting y presiona New.</li>
+<li>Copia mi código, pégalo y presiona el botón de play. Aparece tu personaje.</li>
+<li>Presiona F12 para ver una imagen.</li>
+<li>Elige Render, luego Render Animation, y déjalo trabajar. Puede tardar 10 minutos o más. Te queda un video llamado my_cartoon.mp4.</li>
+</ol>
+<button type="button" data-archivo="starter_scene.py">Copiar el código</button>
+<p class="pie">Hecho con Blender 5.3. También puedes <a href="starter_scene.py" download>descargar el archivo</a>.</p>
+<p>Los colores están al principio del código: cambia eso primero. Para otro personaje, lugar o movimiento, pídeselo a un chat de IA. Yo uso <a href="https://claude.com">Claude</a>.</p>
+<pre id="escena">Cambia este código de Blender por mí. Que siga siendo un solo código que se corre desde la pestaña Scripting.
+
+El personaje: [QUIÉN, PELO, ROPA]
+El lugar: [DÓNDE Y A QUÉ HORA DEL DÍA]
+Qué pasa: [UNA ACCIÓN, SEGUNDO A SEGUNDO]
+La cámara: [DÓNDE EMPIEZA Y DÓNDE TERMINA]
+
+Conserva el estilo de bloques, el formato vertical y tres luces: una cálida, una fría y una por detrás. Usa solo diseños originales. Primero dime en dos líneas qué vas a cambiar.
+
+[PEGA EL CÓDIGO AQUÍ]</pre>
+<button type="button" data-copiar="escena">Copiar el texto de la escena</button>
+</div>
+<div class="camino" data-solo="higgsfield" hidden>
+<h3>Con Higgsfield</h3>
+<span class="costo">De pago · funciona en el navegador</span>
+<p>Hace una imagen y luego la mueve con IA, sin instalar nada. Según sus propios números, un clip de 8 segundos cuesta unos 2 dólares. Todavía no he hecho un video mío con él, así que empieza con un clip corto.</p>
+<ol class="llano">
+<li>Haz una imagen de tu personaje con el primer texto.</li>
+<li>En la imagen terminada, presiona Turn to Video.</li>
+<li>Pega el segundo texto. Pide una sola acción por clip.</li>
+</ol>
+<pre id="imagen">Un personaje 3D de bloques, [QUIÉN, PELO, ROPA], de pie en [LUGAR], [HORA DEL DÍA]. Bloques redondeados como de juguete, ojos cuadrados grandes, luz cálida suave de un lado y luz fría por detrás. Vertical 9:16. Diseño original, sin logos ni texto.</pre>
+<button type="button" data-copiar="imagen">Copiar el texto de la imagen</button>
+<pre id="movimiento">El personaje [UNA ACCIÓN]. La cámara se acerca despacio. Mismo personaje, misma ropa y mismo cuarto de principio a fin. Sin cortes ni texto.</pre>
+<button type="button" data-copiar="movimiento">Copiar el texto del movimiento</button>
+<p><a class="boton" data-af="higgsfield" href="https://higgsfield.ai">Abrir Higgsfield</a></p>
+</div>
+</section>
+<section>
+<h2 class="paso">3. Dale voz</h2>
+<p>Uso <strong>ElevenLabs</strong> con la voz que se llama Chris. Esto fue lo que hizo la diferencia:</p>
+<ol class="llano">
+<li>Dile cómo actuar, entre corchetes. La misma frase cambia por completo.</li>
+<li>Genera toda la historia de una vez. En pedazos suena como personas distintas.</li>
+<li>Quita los silencios y acelérala un poco. Deja una pausa solo antes de un susto.</li>
+</ol>
+<pre id="voz">[curious, slightly spooky storyteller] En mi calle, la luz de tu porche nunca se puede apagar.
+[tense] Y susurró...
+[whispers] apágala.</pre>
+<button type="button" data-copiar="voz">Copiar este ejemplo</button>
+<p style="margin-top:18px">El plan gratis alcanza para probar. Si publicas para ganar dinero, revisa que tu plan incluya la licencia comercial.</p>
+<p><a class="boton" data-af="elevenlabs" href="https://elevenlabs.io">Abrir ElevenLabs</a></p>
+</section>
+<section>
+<h2 class="paso">4. Júntalo todo</h2>
+<ol class="llano">
+<li>Pon los clips y la voz en cualquier editor de video, en vertical.</li>
+<li>Cambia de toma cada 1 a 3 segundos, en la palabra importante.</li>
+<li>Pon las palabras en pantalla, grandes, de una o dos.</li>
+<li>Deja la música bajita y usa solo música que tengas permiso de usar.</li>
+<li>Míralo una vez sin sonido. Si no se entiende, cambia las imágenes, no las palabras.</li>
+</ol>
+</section>
+<p class="otra">¿Hiciste una? Etiqueta a <a href="https://www.instagram.com/bloxpick/">@bloxpick</a> para verla. Todo lo que uso está en <a href="tools.html">mi página de herramientas</a>.</p>
+<footer>Úsala gratis para tus propias caricaturas. Bloxpick no está afiliado a Roblox.<span class="marcas"></span></footer>
+</main>
+<script src="enlaces.js"></script>
+<script src="guide.js"></script>
+</body></html>

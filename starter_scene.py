@@ -1,6 +1,6 @@
 # Block cartoon starter, by Bloxpick.
 # Blender: Scripting tab > New > paste this > Run (the play button).
-# Then: Render > Render Animation. The frames land in a "my_cartoon" folder next to your .blend (or your home folder).
+# Then: Render > Render Animation. You get my_cartoon.mp4 next to your .blend file (or in your home folder if you didn't save it).
 # License: GPL-3.0-or-later. Use it, change it, make your own characters.
 import bpy, math, os
 
@@ -134,5 +134,10 @@ r.engine = "CYCLES"; scene.cycles.samples = 24; scene.cycles.use_denoising = Tru
 r.resolution_x, r.resolution_y, r.resolution_percentage = 1080, 1920, 50
 r.fps = FPS; scene.frame_start, scene.frame_end = 1, last
 folder = os.path.dirname(bpy.data.filepath) or os.path.expanduser("~")
-r.image_settings.file_format = "PNG"
-r.filepath = os.path.join(folder, "my_cartoon", "frame_")
+try: r.image_settings.media_type = "VIDEO"   # Blender 5
+except AttributeError: pass
+r.image_settings.file_format = "FFMPEG"
+r.ffmpeg.format, r.ffmpeg.codec, r.ffmpeg.constant_rate_factor = "MPEG4", "H264", "HIGH"
+r.use_file_extension = False
+r.filepath = os.path.join(folder, "my_cartoon.mp4")
+print("Your video will be saved here:", r.filepath)

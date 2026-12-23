@@ -1,44 +1,17 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How to make your own block cartoon · Bloxpick</title>
-<meta name="description" content="A free guide: write the story, build the characters, give it a voice and put it together.">
-<style>
-@font-face{font-family:"Lilita One";src:url(fuentes/LilitaOne-Regular.ttf);font-display:swap}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;color:#eef3fb;background:#0c1830 linear-gradient(#081123,#14294a 60%,#1c3556) fixed;font:17px/1.5 system-ui,sans-serif}
-main{max-width:520px;margin:0 auto;padding:44px 20px 56px}
-h1{font:400 40px/1.05 "Lilita One",system-ui,sans-serif;margin:0 0 12px;text-wrap:balance}
-p{margin:0}
-.intro{color:#c3d1e8;margin-bottom:26px}
-a:focus-visible{outline:3px solid #ffce54;outline-offset:3px}
-h2{font:400 25px/1.2 "Lilita One",system-ui,sans-serif;margin:38px 0 12px}
-footer{margin-top:36px;font-size:14.5px;color:#a9bad6}
-footer a{color:inherit}
-ol:not(.llano){list-style:none;counter-reset:n;margin:26px 0 0;padding:0}
-ol.llano{margin:16px 0;padding-left:24px} ol.llano li{padding:0 0 10px 6px} ol.llano li::marker{color:#ffce54;font-weight:700}
-h3{font:400 22px/1.2 "Lilita One",system-ui,sans-serif} .mini{margin:30px 0 8px}
-h2.paso{font-size:32px;margin:0 0 10px;color:#ffce54} section{margin-top:52px}
-section a,.pie a{color:#ffe3a1}
-video{display:block;width:100%;height:auto;max-width:300px;margin:0 auto;border-radius:14px}
-.pie{margin:12px 0 22px;font-size:15px;color:#c3d1e8;text-align:center}
-a.boton{display:block;margin-top:14px;padding:15px;border-radius:14px;border:2px solid #ffce54;color:#ffe3a1;font:400 21px/1.2 "Lilita One",system-ui,sans-serif;text-align:center;text-decoration:none}
-.comision{margin-top:16px;padding:12px 16px;border-radius:12px;background:#0a1428;font-size:15px}
-ol:not(.llano) li{counter-increment:n;position:relative;padding:0 0 26px 58px}
-ol:not(.llano) li::before{content:counter(n);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:#ffce54;color:#1d2536;font:400 22px/40px "Lilita One",system-ui,sans-serif;text-align:center}
-ol:not(.llano) li:not(:last-child)::after{content:"";position:absolute;left:19px;top:46px;bottom:6px;width:2px;background:#3a5580}
-li h3{margin:0 0 4px;padding-top:6px}
-.ej{margin-top:8px;color:#ffe3a1;font-style:italic}
-pre{margin:14px 0;padding:18px;border-radius:14px;background:#f6e7c8;color:#1d2536;font:15.5px/1.5 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
-button{width:100%;padding:15px;border:0;border-radius:14px;background:#ffce54;color:#1d2536;font:400 21px/1.2 "Lilita One",system-ui,sans-serif;cursor:pointer}
-button:hover{background:#ffdc82}
-button:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.otra{margin-top:34px} .otra a{color:#ffe3a1}
-</style></head>
+<meta name="description" content="A free guide: write the story, build the characters, give them a voice and put it together.">
+<link rel="stylesheet" href="guide.css">
+</head>
 <body><main>
+<a class="idioma" href="guia.html">Español</a>
 <h1>How to make your own block cartoon</h1>
-<p class="intro">This is how I make mine. You can have a character waving at you today, for free, without knowing how to animate.</p>
+<p class="intro">This is how I make mine, in four steps. You don't need to know how to draw or animate.</p>
 <video src="img/starter.mp4" poster="img/starter.jpg" width="360" height="640" autoplay muted loop playsinline aria-label="A block character with orange hair waves at the camera"></video>
-<p class="pie">You will make this one in step 2.</p>
+<p class="pie">You can make this one today, for free. It's in step 2.</p>
+<div class="resumen"><p><strong>On your phone?</strong> You can do the story and the voice right now.</p><p><strong>On a computer?</strong> You can do all of it.</p></div>
+<p class="otra" style="margin-top:14px"><button type="button" data-enviar hidden>Send this page to my computer</button></p>
 <section>
 <h2 class="paso">1. Write the story</h2>
 <p>A rule and a monster are not enough. We need to care about someone. These are the seven beats of The Porch Light, my first story, with the line I used for each one.</p>
@@ -52,7 +25,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 <li><h3>The last picture</h3><p>End on an image that answers one question and opens a bigger one. No explaining.</p><p class="ej">So I blinked twice, and turned mine off.</p></li>
 </ol>
 <h3 class="mini">Now write yours</h3>
-<p>Fill in the four brackets and paste it into any AI chat. Then cut every line you would not say out loud.</p>
+<p>Fill in the brackets and paste it into any AI chat. Then cut every line you would not say out loud.</p>
 <pre id="historia">Write a 60 second scary story told in first person by a kid.
 The everyday object is: [OBJECT]
 The rule is: [RULE]
@@ -65,16 +38,20 @@ Use sentences of 3 to 10 words and specific details, like an exact time. About 1
 </section>
 <section>
 <h2 class="paso">2. Build the character</h2>
-<p>Blender is free. You don't have to learn all of it, because a script builds the scene for you. You need a computer for this step, so send yourself this page if you're on your phone.</p>
+<div class="camino">
+<h3>With Blender</h3>
+<span class="costo">Free · needs a computer</span>
+<p>This is what I use. A script builds the scene, so you don't have to learn all of Blender.</p>
 <ol class="llano">
 <li>Install <a href="https://www.blender.org/download/">Blender</a> and open it.</li>
 <li>Go to the Scripting tab and press New.</li>
-<li>Copy my starter script, paste it and press the play button.</li>
-<li>Press F12 to see one picture, or choose Render, then Render Animation, to get all of them.</li>
+<li>Copy my starter script, paste it and press the play button. Your character appears.</li>
+<li>Press F12 to see one picture.</li>
+<li>Choose Render, then Render Animation, and let it run. It can take 10 minutes or more. You get a video called my_cartoon.mp4.</li>
 </ol>
 <button type="button" data-archivo="starter_scene.py">Copy the starter script</button>
 <p class="pie">Made with Blender 5.3. You can also <a href="starter_scene.py" download>download the file</a>.</p>
-<p>The colors are at the top of the script, so change those first. For everything else, ask an AI chat. I use <a href="https://claude.com">Claude</a>.</p>
+<p>The colors are at the top of the script, so change those first. For a new character, place or movement, ask an AI chat. I use <a href="https://claude.com">Claude</a>.</p>
 <pre id="escena">Change this Blender script for me. Keep it as one script that runs from the Scripting tab.
 
 The character: [WHO, HAIR, CLOTHES]
@@ -86,26 +63,42 @@ Keep the block style, the vertical format and three lights: one warm, one cool a
 
 [PASTE THE SCRIPT HERE]</pre>
 <button type="button" data-copiar="escena">Copy the scene prompt</button>
-<div data-solo="higgsfield" hidden>
-<h3 class="mini">If you don't want to use Blender</h3>
-<p>Higgsfield makes AI video clips from a picture or a description. I haven't made one of my videos with it yet, so try it before you pay.</p>
+</div>
+<div class="camino" data-solo="higgsfield" hidden>
+<h3>With Higgsfield</h3>
+<span class="costo">Paid · works in the browser</span>
+<p>It makes a picture and then moves it with AI, so there is nothing to install. By their own numbers, an 8 second clip costs about 2 dollars. I haven't made one of my videos with it yet, so start with one short clip.</p>
+<ol class="llano">
+<li>Make a picture of your character with the first prompt.</li>
+<li>On the finished picture, press Turn to Video.</li>
+<li>Paste the second prompt. Ask for one action per clip.</li>
+</ol>
+<pre id="imagen">A 3D block character, [WHO, HAIR, CLOTHES], standing in [PLACE], [TIME OF DAY]. Rounded toy-like blocks, big square eyes, soft warm light on one side, cool light behind. Vertical 9:16. Original design, no logos, no text.</pre>
+<button type="button" data-copiar="imagen">Copy the picture prompt</button>
+<pre id="movimiento">The character [ONE ACTION]. The camera pushes in slowly. Same character, same clothes, same room from start to end. No cuts, no text.</pre>
+<button type="button" data-copiar="movimiento">Copy the movement prompt</button>
 <p><a class="boton" data-af="higgsfield" href="https://higgsfield.ai">Open Higgsfield</a></p>
 </div>
 </section>
 <section>
 <h2 class="paso">3. Give it a voice</h2>
-<p>I use <strong>ElevenLabs</strong> with the voice called Chris. Three things made the biggest difference:</p>
+<p>I use <strong>ElevenLabs</strong> with the voice called Chris. These are the things that made the difference:</p>
 <ol class="llano">
-<li>Tell it how to act, in brackets: <em>[whispers] turn it off</em>.</li>
+<li>Tell it how to act, in brackets. The same line changes completely.</li>
 <li>Generate the whole story at once. Short pieces sound like different people.</li>
 <li>Cut the silence and speed it up a little. Leave a pause only before a scare.</li>
 </ol>
+<pre id="voz">[curious, slightly spooky storyteller] On my street, your porch light can never go out.
+[tense] And it whispered...
+[whispers] turn it off.</pre>
+<button type="button" data-copiar="voz">Copy this example</button>
+<p style="margin-top:18px">The free plan is enough to try it. If you post to earn money, check that your plan includes the commercial license.</p>
 <p><a class="boton" data-af="elevenlabs" href="https://elevenlabs.io">Open ElevenLabs</a></p>
 </section>
 <section>
 <h2 class="paso">4. Put it together</h2>
 <ol class="llano">
-<li>Drop the pictures and the voice into any video editor at 24 frames per second.</li>
+<li>Put the clips and the voice in any video editor, vertical.</li>
 <li>Change the shot every 1 to 3 seconds, on the word that matters.</li>
 <li>Show the words on screen, big, one or two at a time.</li>
 <li>Keep the music low, and use only music you are allowed to use.</li>
@@ -113,36 +106,8 @@ Keep the block style, the vertical format and three lights: one warm, one cool a
 </ol>
 </section>
 <p class="otra">Made one? Tag <a href="https://www.instagram.com/bloxpick/">@bloxpick</a> so I can see it. Everything I use is on <a href="tools.html">my tools page</a>.</p>
-<footer>Free to use for your own cartoons. Bloxpick is not affiliated with Roblox.<span id="marcas"></span></footer>
+<footer>Free to use for your own cartoons. Bloxpick is not affiliated with Roblox.<span class="marcas"></span></footer>
 </main>
 <script src="enlaces.js"></script>
-<script>
-// Enlaces de afiliado: el aviso sale pegado al enlace, antes de tocarlo.
-const NOMBRE = {elevenlabs: "ElevenLabs", higgsfield: "Higgsfield"};
-for (const a of document.querySelectorAll("[data-af]")) {
-  const id = a.dataset.af, url = enlaceAfiliado(id);
-  if (!url) continue;
-  a.href = url; a.rel = "sponsored";
-  const p = document.createElement("p"); p.className = "comision";
-  p.textContent = `Ad. I'm an independent affiliate of ${NOMBRE[id]} and I may earn a commission if you subscribe through this link.`;
-  a.parentElement.before(p);
-  const caja = a.closest("[data-solo]"); if (caja) caja.hidden = false;
-}
-document.getElementById("marcas").textContent = MARCAS();
-
-async function copiar(boton, leer, elegir) {
-  const antes = boton.textContent;
-  try { await navigator.clipboard.writeText(await leer()); boton.textContent = "Copied"; }
-  catch { boton.textContent = elegir(); }
-  setTimeout(() => boton.textContent = antes, 2500);
-}
-for (const b of document.querySelectorAll("[data-copiar]")) {
-  const t = document.getElementById(b.dataset.copiar);
-  b.addEventListener("click", () => copiar(b, () => t.textContent, () => { getSelection().selectAllChildren(t); return "Selected. Now copy it"; }));
-}
-for (const b of document.querySelectorAll("[data-archivo]")) {
-  const guion = fetch(b.dataset.archivo).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); }); guion.catch(() => {});
-  b.addEventListener("click", () => copiar(b, () => guion, () => "Couldn't copy. Use the download link"));
-}
-</script>
+<script src="guide.js"></script>
 </body></html>
