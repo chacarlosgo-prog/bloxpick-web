@@ -36,3 +36,10 @@ for (const b of document.querySelectorAll("[data-enviar]")) {
   b.hidden = false;
   b.addEventListener("click", () => navigator.share({title: document.title, url: location.href}).catch(() => {}));
 }
+
+// Marca en el índice el paso que se está leyendo.
+const pasos = [...document.querySelectorAll(".idx a")];
+const vista = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) for (const a of pasos) a.classList.toggle("on", a.hash === "#" + e.target.id); }, {rootMargin: "-20% 0px -70%"});
+for (const s of document.querySelectorAll("main section[id]")) vista.observe(s);
+// Quien pide menos movimiento ve los clips quietos.
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) for (const v of document.querySelectorAll("video")) { v.autoplay = false; v.pause(); }
