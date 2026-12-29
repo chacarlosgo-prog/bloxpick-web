@@ -4,6 +4,8 @@
 Uso:
   python3 publicar.py videos/mi_video.mp4 "Texto del post"            # prueba, NO publica
   python3 publicar.py videos/mi_video.mp4 "Texto del post" --confirmar  # publica de verdad
+  Opciones: --audio=<audio_id> --audio-vol=<1-100> --video-vol=<1-100>  (canción del catálogo de Instagram)
+            --solo-contenedor  (crea el contenedor y espera a que Instagram lo procese, sin publicar)
 
 El video debe estar ya subido a la rama main de este repo, para que
 GitHub Pages lo sirva en https://chacarlosgo-prog.github.io/bloxpick-web/videos/...
@@ -31,7 +33,9 @@ def llamar(metodo, ruta, **params):
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    confirmar = "--confirmar" in sys.argv
+    opc = dict(a[2:].split("=", 1) for a in sys.argv[1:] if a.startswith("--") and "=" in a)
+    solo_cont = "--solo-contenedor" in sys.argv
+    confirmar = "--confirmar" in sys.argv or solo_cont
     if len(args) != 2:
         sys.exit(__doc__)
     ruta_video, texto = args
@@ -61,8 +65,15 @@ def main():
         return
 
     # 2. Crear el contenedor del Reel y esperar a que Instagram procese el video
+    extra = {}
+    if "audio" in opc:
+        conf = {"audio_id": opc["audio"]}
+        if "audio-vol" in opc: conf["audio_volume"] = int(opc["audio-vol"])
+        if "video-vol" in opc: conf["video_volume"] = int(opc["video-vol"])
+        extra["audio_configuration"] = json.dumps(conf)
+        print(f"Audio: {conf}")
     cont = llamar("POST", f"{ig}/media", media_type="REELS", video_url=url,
-                  caption=texto, share_to_feed="true")["id"]
+                  caption=texto, share_to_feed="true", **extra)["id"]
     print(f"Contenedor {cont} creado, procesando...")
     for _ in range(60):
         estado = llamar("GET", cont, fields="status_code,status")
@@ -73,6 +84,10 @@ def main():
         time.sleep(10)
     else:
         sys.exit("Instagram tardó más de 10 minutos en procesar el video.")
+
+    if solo_cont:
+        print(f"CONTENEDOR LISTO ({cont}); no se publicó nada.")
+        return
 
     # 3. Publicar
     post = llamar("POST", f"{ig}/media_publish", creation_id=cont)["id"]
