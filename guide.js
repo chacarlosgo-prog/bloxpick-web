@@ -9,8 +9,8 @@ for (const a of document.querySelectorAll("[data-af]")) {
   if (!url) continue;
   a.href = url; a.rel = "sponsored";
   const p = document.createElement("p"); p.className = "comision";
-  p.textContent = ES ? `Publicidad. Soy afiliado independiente de ${NOMBRE[id]} y puedo ganar una comisión si te suscribes con este enlace.`
-                     : `Ad. I'm an independent affiliate of ${NOMBRE[id]} and I may earn a commission if you subscribe through this link.`;
+  p.textContent = ES ? `Publicidad · Afiliado independiente de ${NOMBRE[id]}, puedo ganar comisión`
+                     : `Ad · Independent affiliate of ${NOMBRE[id]}, I may earn a commission`;
   a.parentElement.before(p);
   const caja = a.closest("[data-solo]"); if (caja) caja.hidden = false;
 }
