@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The tools behind my videos · Bloxpick</title>
+<meta name="description" content="What I use to make block-character story videos: voice, animation, ideas and editing.">
+<style>
+@font-face{font-family:"Lilita One";src:url(fuentes/LilitaOne-Regular.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#eef3fb;background:#0c1830 linear-gradient(#081123,#14294a 60%,#1c3556) fixed;font:17px/1.5 system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:44px 20px 56px}
+h1{font:400 40px/1.05 "Lilita One",system-ui,sans-serif;margin:0 0 12px;text-wrap:balance}
+p{margin:0}
+.intro{color:#c3d1e8;margin-bottom:26px}
+.aviso{margin:-8px 0 28px;padding:12px 16px;border-radius:12px;background:#0a1428;color:#dfe8f6;font-size:15px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+a.casa{display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center;padding:18px;border-radius:14px;background:#f6e7c8;color:#1d2536;text-decoration:none}
+a.casa:hover{background:#ffefcb}
+a:focus-visible{outline:3px solid #ffce54;outline-offset:3px}
+.nombre{font:400 25px/1.15 "Lilita One",system-ui,sans-serif}
+.uso{grid-column:1;font-size:15.5px;color:#434c60}
+.ad{align-self:start;font-weight:700;font-size:14px;padding:3px 9px;border-radius:7px;background:#1d2536;color:#fff}
+h2{font:400 25px/1.2 "Lilita One",system-ui,sans-serif;margin:38px 0 12px}
+a.juego{display:block;padding:16px 18px;border-radius:14px;border:2px solid #ffce54;color:#ffe3a1;text-decoration:none;font-weight:600}
+footer{margin-top:36px;font-size:14.5px;color:#a9bad6}
+footer a{color:inherit}
+</style></head>
+<body><main>
+<h1>The tools behind my videos</h1>
+<p class="intro">I make block-character stories with a small set of tools. These are the ones I use.</p>
+<p class="aviso" id="aviso" hidden>Links marked <strong>Ad</strong> are affiliate links. I'm an independent affiliate and I may earn a commission if you subscribe through them.</p>
+<ul id="lista"></ul>
+<h2>Make your own</h2>
+<a class="juego" href="guide.html">Free guide: your first block cartoon</a>
+<h2>The game I'm building</h2>
+<a class="juego" href="https://www.roblox.com/games/137770585548328">Bubble a Pet, on Roblox</a>
+<footer>Bloxpick is not affiliated with Roblox. <a href="https://www.instagram.com/bloxpick/">@bloxpick on Instagram</a><span id="marcas"></span></footer>
+</main>
+<script src="enlaces.js"></script>
+<script>
+const HERRAMIENTAS = [
+  {id:"elevenlabs", nombre:"ElevenLabs", uso:"The narrator's voice. You can tell it to whisper, rush or sound scared.", url:"https://elevenlabs.io"},
+  {nombre:"Blender", uso:"Every character, street and camera move. It's free.", url:"https://www.blender.org"},
+  {nombre:"Claude", uso:"Writes the code that builds and animates each scene in Blender.", url:"https://claude.com"},
+  {id:"vidiq", nombre:"vidIQ", uso:"Finding which video formats are taking off before I write.", url:"https://vidiq.com"},
+  {id:"higgsfield", soloConEnlace:true, nombre:"Higgsfield", uso:"Makes AI video clips if you don't want to use Blender. I haven't used it in my videos yet.", url:"https://higgsfield.ai"},
+];
+document.getElementById("marcas").textContent = MARCAS();
+const lista = document.getElementById("lista");
+for (const h of HERRAMIENTAS) {
+  const af = h.id ? enlaceAfiliado(h.id) : "", pagado = !!af;
+  if (h.soloConEnlace && !pagado) continue;
+  const li = document.createElement("li"), a = document.createElement("a");
+  a.className = "casa"; a.href = pagado ? af : h.url; if (pagado) a.rel = "sponsored";
+  const pon = (clase, texto) => { const s = document.createElement("span"); s.className = clase; s.textContent = texto; a.append(s); };
+  pon("nombre", h.nombre);
+  if (pagado) { pon("ad", "Ad"); document.getElementById("aviso").hidden = false; }
+  pon("uso", h.uso);
+  li.append(a); lista.append(li);
+}
+</script>
+</body></html>
