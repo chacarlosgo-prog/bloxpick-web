@@ -6,5 +6,5 @@ RAW = "https://raw.githubusercontent.com/chacarlosgo-prog/bloxpick-web/claude/pr
 for e in json.load(open("cola_historias.json")):
     if e["fecha"] == fecha:
         sys.exit(subprocess.call(["python3", "publicar.py", RAW + e["video"] + ".mp4", e["texto"],
-            f"--audio={e['audio']}", f"--audio-vol={e['vol']}", "--confirmar","--ia"]))
+            f"--audio={e['audio']}", f"--audio-vol={e['vol']}", "--confirmar"]+(["--ia"] if e.get("ia",True) else [])))
 sys.exit(f"Nada en la cola para {fecha}")
