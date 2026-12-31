@@ -72,6 +72,8 @@ def main():
         if "video-vol" in opc: conf["video_volume"] = int(opc["video-vol"])
         extra["audio_configuration"] = json.dumps(conf)
         print(f"Audio: {conf}")
+    if "--ia" in sys.argv:
+        extra["is_ai_generated"] = "true"
     cont = llamar("POST", f"{ig}/media", media_type="REELS", video_url=url,
                   caption=texto, share_to_feed="true", **extra)["id"]
     print(f"Contenedor {cont} creado, procesando...")
@@ -93,6 +95,9 @@ def main():
     post = llamar("POST", f"{ig}/media_publish", creation_id=cont)["id"]
     link = llamar("GET", post, fields="permalink").get("permalink")
     print(f"PUBLICADO: {link}")
+    if "--ia" in sys.argv:
+        ia = llamar("GET", post, fields="is_ai_generated").get("is_ai_generated")
+        print("ETIQUETA IA: puesta por API" if ia else "ETIQUETA IA: NO quedó; ponerla desde Chrome con el Remote Control")
 
 
 if __name__ == "__main__":
